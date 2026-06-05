@@ -1,0 +1,25 @@
+bls-cpi-base-endpoint: "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+output_path: "output/"
+bls-series:
+  - CUUR0000SA0   # US National, All items
+  - CUUR0000SAF11 # US National — Food at home
+  - CUUR0000SAH1  # US National — Shelter
+  - CUUR0000SA0E  # US National — Energy
+  - CUUR0000SAM   # US National — Medical care
+  - CUUR0000SAT   # US National — Transportation
+  - CUURS12ASA0   # NY Metro — All items
+  - CUURS12ASAF11 # NY Metro — Food at home
+  - CUURS12ASAH1  # NY Metro — Shelter
+  - CUURS12ASA0E  # NY Metro — Energy
+  - CUURS12ASAM   # NY Metro — Medical care
+  - CUURS12ASAT   # NY Metro — Transportation
+bls-items:
+  SA0:   "All Items"      # All items
+  SAF11: "Food at Home"   # Food at home  
+  SAH1:  "Shelter"        # Shelter
+  SA0E:  "Energy"         # Energy
+  SAM:   "Medical Care"   # Medical care
+  SAT:   "Transportation" # Transporation
+startyear: "2018" # One year earlier than 2019 so YoY calculation is not null for first year.
+endyear: "2026"
+price-gouge-percentage-threshold: 0.10  # Per NY OAG proposed rule, March 2023
